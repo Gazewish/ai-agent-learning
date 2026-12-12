@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Environment secrets (绝对不要提交真实 API Key!)
+.env
+.env.local
+
+# Local outputs & databases
+*.db
+*.sqlite3
+week1_output.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
